@@ -1,0 +1,10 @@
+body.unified-page{background:#f8f6f1;color:#292929} .unified-page .home-header{background:#f8f6f1} .unified-page .inner-art-wrap{max-width:1450px;margin:24px auto 0;padding:0 3%}.unified-page .inner-art{display:block;width:100%;height:auto;mix-blend-mode:multiply}.unified-page .page-heading{padding-top:30px}.unified-page .warm-section{background:#f1eee8}.unified-page .site-footer{background:#f8f6f1}.unified-page .home-nav a[aria-current=page]{border-bottom:1px solid #333;text-decoration:none;color:#333}.unified-page .home-header{position:relative;z-index:20}@media(max-width:900px){.unified-page .inner-art-wrap{margin-top:12px;padding:0 1%}.unified-page .page-heading{padding-top:20px}}
+/* Artwork appears exclusively behind the header on interior pages. */
+.unified-page .home-header{box-sizing:border-box;max-width:none;min-height:215px;padding:40px max(4.2%, calc((100vw - 1380px)/2));background-color:#f8f6f1;background-image:linear-gradient(rgba(248,246,241,.64),rgba(248,246,241,.64)),url("the-return-artwork.png");background-position:center 53%;background-repeat:no-repeat;background-size:cover;align-items:flex-start}
+.unified-page .home-brand,.unified-page .home-nav a{position:relative;z-index:1}
+.unified-page .page-heading{padding-top:64px}
+@media(max-width:900px){.unified-page .home-header{min-height:155px;padding:32px 5%;background-position:center center}.unified-page .page-heading{padding-top:36px}}
+
+/* Interior header: name left, navigation right. */
+.unified-page .home-header{justify-content:space-between}
+.unified-page .home-brand{margin-right:auto;text-align:left}

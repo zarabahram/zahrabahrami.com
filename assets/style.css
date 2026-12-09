@@ -57,3 +57,75 @@ p{margin:0 0 22px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
 .email-placeholder a{text-decoration:none;overflow-wrap:anywhere}.email-placeholder a:hover{text-decoration:underline}
+
+/* Homepage without illustration */
+.hero-text-only{grid-template-columns:minmax(0,1fr);min-height:auto;max-width:1160px}
+.hero-text-only .hero-copy{max-width:850px}
+
+/* Homepage preview revisions */
+.header-inner{flex-direction:column;align-items:stretch;gap:0;padding-top:27px;min-height:0}
+.brand{align-self:flex-start;margin-bottom:24px}
+.brand-name{font-size:clamp(38px,4.8vw,60px)}
+.brand-role{font-size:11px;letter-spacing:.14em;margin-top:7px}
+.nav-links{width:100%;border-top:1px solid var(--line);gap:34px;padding:16px 0}
+.hero-text-only{min-height:0;display:block;padding-block:100px 100px}
+.hero-text-only .hero-copy{max-width:1060px}
+.hero-text-only h1{font-size:clamp(48px,6.2vw,88px);max-width:1000px}
+.hero-subtitle{font-size:clamp(18px,2.2vw,27px);line-height:1.4;margin:0 0 32px;max-width:920px}
+@media(max-width:760px){.header-inner{position:relative;padding-top:17px}.brand{margin-bottom:18px}.brand-name{font-size:36px}.menu-toggle{position:absolute;right:0;top:27px}.nav-links{display:none;position:static;padding:15px 0}.nav-links.open{display:flex}.hero-text-only{padding-block:70px}.hero-text-only h1{font-size:clamp(44px,11vw,68px)}}
+
+/* Latest requested changes */
+body,h1,h2,h3,.brand-name,.art-word,.email-placeholder{font-family:Arial,Helvetica,sans-serif}
+.site-header{border-bottom:0}
+.brand{align-self:center;text-align:center}
+.nav-links{border-top:0;justify-content:center}
+.hero-text-only h1{font-size:clamp(17px,1.6vw,21px);font-weight:400;letter-spacing:normal;line-height:1.85;max-width:650px}
+@media(max-width:760px){.hero-text-only h1{font-size:17px}}
+
+/* Requested typography */
+h1,h2,h3,.brand-name{font-family:Georgia,"Times New Roman",serif}
+body,.nav-links{font-family:Arial,Helvetica,sans-serif}
+
+/* Match the subtitle size to the invitation text */
+.hero-text-only .hero-subtitle{font-size:clamp(17px,1.6vw,21px)}
+@media(max-width:760px){.hero-text-only .hero-subtitle{font-size:17px}}
+
+/* Current homepage heading emphasis */
+.hero-text-only h1{font-weight:700}
+
+/* Homepage: text then consultation button, centred footer */
+.intro-layout-home .intro-message{font-size:15px;color:#4f5851}
+.intro-layout-home .intro-message .actions{margin-top:24px}
+.site-footer .footer-inner{justify-content:center;text-align:center}
+@media(max-width:760px){.site-footer .footer-inner{align-items:center}}
+
+/* Place to Begin: heading and paragraph together, consultation on right */
+.intro-layout-home{grid-template-columns:180px minmax(0,1.2fr) minmax(230px,.75fr);align-items:start}
+.intro-layout-home .intro-message h2{margin-top:0}
+.intro-layout-home .intro-message p{margin-top:22px;font-size:15px;color:#4f5851}
+.intro-layout-home .intro-action{display:flex;justify-content:flex-end;align-self:center}
+.intro-layout-home .intro-action .button{white-space:nowrap}
+@media(max-width:1050px){.intro-layout-home{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.intro-layout-home .eyebrow{grid-column:1/-1}.intro-layout-home .intro-action{grid-column:2;justify-content:flex-start}}
+@media(max-width:760px){.intro-layout-home{grid-template-columns:1fr}.intro-layout-home .eyebrow,.intro-layout-home .intro-action{grid-column:auto}.intro-layout-home .intro-action{justify-content:flex-start}}
+
+/* Place to Begin: left-aligned heading, paragraph and button */
+.intro-layout-home{display:block;max-width:1160px}
+.intro-layout-home .eyebrow{margin-bottom:25px}
+.intro-layout-home .intro-message{max-width:780px}
+.intro-layout-home .intro-message h2{margin-top:0}
+.intro-layout-home .intro-message p{margin-top:22px;font-size:15px;color:#4f5851}
+.intro-layout-home .intro-action{display:flex;justify-content:flex-start;margin-top:28px}
+
+/* A Place to Begin: all content grouped on the right, vertically stacked */
+.intro-layout-home{display:flex;flex-direction:column;align-items:flex-end;max-width:1160px}
+.intro-layout-home .eyebrow,.intro-layout-home .intro-message{width:min(100%,690px)}
+.intro-layout-home .intro-message{max-width:690px}
+.intro-layout-home .intro-action{justify-content:flex-start;margin-top:28px}
+@media(max-width:760px){.intro-layout-home .eyebrow,.intro-layout-home .intro-message{width:100%}}
+
+/* A Place to Begin: label on left, content and consultation on right */
+.intro-layout-home{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,690px);column-gap:38px;align-items:start;max-width:1160px}
+.intro-layout-home .eyebrow{grid-column:1;width:auto;margin:0;text-align:left}
+.intro-layout-home .intro-message{grid-column:2;width:100%;max-width:690px}
+.intro-layout-home .intro-action{justify-content:flex-start;margin-top:28px}
+@media(max-width:760px){.intro-layout-home{grid-template-columns:1fr;row-gap:20px}.intro-layout-home .eyebrow,.intro-layout-home .intro-message{grid-column:1;width:100%}}
