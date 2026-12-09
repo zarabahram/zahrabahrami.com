@@ -18,3 +18,4 @@ Static website for GitHub Pages, with 4 main navigation pages plus a homepage.
 - Confirm fees, session duration, cancellation terms, client eligibility and crisis protocols before accepting clients.
 - Avoid publishing confidential client information.
 - The site intentionally does not collect sensitive clinical information through an online form.
+- Website ready for publication
